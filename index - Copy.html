@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Uchechukwu Ogbodo | Frontend Web Developer</title>
+
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome: gives us the official icons (HTML5, CSS3, JS, Python, GitHub...) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- Our own styles -->
+    <link rel="stylesheet" href="style - Copy.css" />
+  </head>
+
+  <body>
+    <!-- ========== HEADER (stays at the top when you scroll) ========== -->
+    <header>
+      <nav>
+        <h2>MY PORTFOLIO.</h2>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact" class="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- SIDE SOCIAL ICONS (hide after the hero, show again at the -->
+    <div class="side-socials" id="sideSocials">
+      <a
+        href="https://github.com/tunechicode"
+        target="_blank"
+        aria-label="GitHub"
+        ><i class="fa-brands fa-github"></i
+      ></a>
+      <a
+        href="https://www.facebook.com/share/1C2vEsA1HU/"
+        target="_blank"
+        aria-label="Facebook"
+        ><i class="fa-brands fa-facebook"></i
+      ></a>
+      <a href="https://x.com/uchebby_38" target="_blank" aria-label="X"
+        ><i class="fa-brands fa-x-twitter"></i
+      ></a>
+    </div>
+
+  
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="intro">Hello, I'm</p>
+        <h1>Uchechukwu Ogbodo</h1>
+        <h2>Frontend Web Developer</h2>
+
+        <p class="description">
+          I build clean, <strong>responsive websites</strong> and
+          <strong>landing pages</strong>
+          for small businesses and creative brands. I focus on neat layouts,
+          <strong>fast loading</strong> and details that make every page easy to
+          use on any screen.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-solid">View My Projects</a>
+          <a href="#contact" class="btn btn-outline open-form">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img src="C:\Users\USER\Desktop\ester portfolio 2\images - Copy\hhh.png" alt="Portrait of Uchechukwu Ogbodo" />
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="section-label">SKILLS</p>
+      <h2 class="section-title">What I work with</h2>
+
+      <div class="skills">
+        <div class="skill"><i class="fa-brands fa-html5 html"></i> HTML</div>
+        <div class="skill"><i class="fa-brands fa-css3-alt css"></i> CSS</div>
+        <div class="skill"><i class="fa-brands fa-js js"></i> JavaScript</div>
+        <div class="skill">
+          <i class="fa-brands fa-python python"></i> Python
+        </div>
+      </div>
+    </section>
+
+  
+    <section class="section" id="projects">
+      <p class="section-label">PROJECTS</p>
+      <h2 class="section-title">Things I've built</h2>
+
+      <div class="projects">
+        <!-- To add another project, copy this whole "project" block -->
+        <div class="project">
+          <a href="https://aveline-resturant.netlify.app/" target="_blank"
+            ><img src="C:\Users\USER\Desktop\ester portfolio 2\aveline - Copy.jpg" alt="Aveline Restaurant website"
+          /></a>
+          <div class="project-body">
+            <h3>Avalon Restaurant</h3>
+            <p>Responsive restaurant website with a menu and table booking.</p>
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JS</span>
+            </div>
+
+            <div class="project-buttons">
+              <a
+                href="https://aveline-resturant.netlify.app/"
+                target="_blank"
+                class="btn btn-solid btn-small"
+                >Live Demo</a
+              >
+              <a
+                href="https://github.com/tunechicode/Aveline-resturant"
+                target="_blank"
+                class="btn btn-outline btn-small"
+                >GitHub Repo</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="section-label">CONTACT</p>
+      <h2>Let's work together<span>.</span></h2>
+      <p class="contact-text">Open to remote work and freelance projects.</p>
+      <p class="contact-note">
+        Press the button, fill in the form, and your message goes straight to my
+        email inbox.
+      </p>
+
+      <button class="btn btn-solid open-form" type="button">Contact me</button>
+      <a
+        href="https://wa.me/2347084360019"
+        target="_blank"
+        class="btn btn-outline"
+        >Chat on WhatsApp</a
+      >
+
+      <!-- The form is hidden until "Contact me" is pressed -->
+      <form
+        id="contactForm"
+        class="form"
+        action="https://formspree.io/f/myejggbk"
+        method="POST"
+      >
+        <label for="name">Full Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your name"
+          required
+        />
+
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        />
+
+        <label for="phone">Phone Number</label>
+        <div class="phone-row">
+          <select name="code" aria-label="Country code">
+            <option>+234</option>
+            <option>+1</option>
+            <option>+44</option>
+          </select>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Phone number"
+          />
+        </div>
+
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="6"
+          placeholder="Type your message here"
+          required
+        ></textarea>
+
+        <button class="btn btn-solid send-btn" type="submit">
+          Send Message by Email
+        </button>
+      </form>
+    </section>
+
+    
+    <footer>
+      <p>© 2026 Uchechukwu Ogbodo</p>
+      <div class="footer-icons">
+        <a
+          href="https://github.com/tunechicode"
+          target="_blank"
+          aria-label="GitHub"
+          ><i class="fa-brands fa-github"></i
+        ></a>
+        <a
+          href="https://www.facebook.com/share/1C2vEsA1HU/"
+          target="_blank"
+          aria-label="Facebook"
+          ><i class="fa-brands fa-facebook"></i
+        ></a>
+        <a href="https://x.com/uchebby_38" target="_blank" aria-label="X"
+          ><i class="fa-brands fa-x-twitter"></i
+        ></a>
+      </div>
+    </footer>
+
+    
+    <script>
+      // 1. Open the contact form when any "Contact" button is pressed
+      var form = document.getElementById("contactForm");
+      var openButtons = document.querySelectorAll(".open-form");
+
+      for (var i = 0; i < openButtons.length; i++) {
+        openButtons[i].addEventListener("click", function () {
+          form.classList.add("show");
+          form.scrollIntoView({ behavior: "smooth" });
+        });
+      }
+
+      // 2. Hide the side social icons once you scroll past the hero, show them again at the top
+      var hero = document.getElementById("home");
+      var sideSocials = document.getElementById("sideSocials");
+
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > hero.offsetHeight - 150) {
+          sideSocials.classList.add("hidden");
+        } else {
+          sideSocials.classList.remove("hidden");
+        }
+      });
+    </script>
+  </body>
+</html>
